@@ -1,0 +1,3 @@
+C:/Users/samue/Dropbox/Data Structures/reclistsStudentVersion/cmake-build-debug/CMakeFiles/reclistsStudentVersion.dir
+C:/Users/samue/Dropbox/Data Structures/reclistsStudentVersion/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/samue/Dropbox/Data Structures/reclistsStudentVersion/cmake-build-debug/CMakeFiles/rebuild_cache.dir
